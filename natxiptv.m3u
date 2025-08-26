@@ -1,0 +1,121 @@
+#EXTM3U
+#EXTINF:0 tvg-country="NI", 3ABN Latino
+https://3abn.bozztv.com/3abn2/Lat_live/smil:Lat_live.smil/playlist.m3u8
+
+#EXTINF:0 tvg-country="NI", Hitn
+http://proxpanel.pro:80/live/112233/332211/636619.ts
+
+#EXTINF:0 tvg-country="NI", Canal 10 Nicaragua
+https://d3pkdydaroq3im.cloudfront.net/original.m3u8
+#EXTINF:0 tvg-country="NI", Canal 4 Nicaragua
+http://proxpanel.pro:80/live/112233/332211/688757.ts
+#EXTINF:0 tvg-country="NI", Canal 2 Nicaragua
+http://proxpanel.pro:80/live/112233/332211/688765.ts
+#EXTINF:0 tvg-country="NI", Canal 6
+http://proxpanel.pro:80/live/112233/332211/688758.ts
+#EXTINF:0 tvg-country="NI", Canal 8
+http://proxpanel.pro:80/live/112233/332211/688764.ts
+
+#EXTINF:0 tvg-country="NI", Animal Planet
+http://cdn1host.online:8080/live/xman1/899PBb5mwA/61.ts
+
+#EXTINF:0 tvg-country="NI", History
+http://cdn1host.online:8080/live/xman1/899PBb5mwA/57.ts
+#EXTINF:0 tvg-country="NI", History 2
+http://cdn1host.online:8080/live/xman1/899PBb5mwA/289.ts
+
+#EXTINF:0 tvg-country="NI", Discovery Channel
+http://cdn1host.online:8080/live/xman1/899PBb5mwA/60.ts
+#EXTINF:0 tvg-country="NI", Discovery Science
+http://cdn1host.online:8080/live/xman1/899PBb5mwA/110.ts
+#EXTINF:0 tvg-country="NI", Discovery Theater
+http://cdn1host.online:8080/live/xman1/899PBb5mwA/56.ts
+#EXTINF:0 tvg-country="NI", Discovery ID
+http://cdn1host.online:8080/live/xman1/899PBb5mwA/32.ts
+#EXTINF:0 tvg-country="NI", Discovery World
+http://cdn1host.online:8080/live/xman1/899PBb5mwA/59.ts
+#EXTINF:0 tvg-country="NI", Discovery H&H
+http://cdn1host.online:8080/live/xman1/899PBb5mwA/62.ts
+#EXTINF:0 tvg-country="NI", Discovery Kids
+http://cdn1host.online:8080/live/xman1/899PBb5mwA/43.ts
+#EXTINF:0 tvg-country="NI", Discovery TLC
+http://cdn1host.online:8080/live/xman1/899PBb5mwA/65.ts
+#EXTINF:0 tvg-country="NI", Discovery Turbo
+http://cdn1host.online:8080/live/xman1/899PBb5mwA/285.ts
+#EXTINF:0 tvg-country="NI", Discovery Espanol Usa
+http://proxpanel.pro:80/live/112233/332211/474.ts
+
+#EXTINF:0 tvg-country="NI", Nat Geo Wild HD
+http://proxpanel.pro:80/live/112233/332211/663096.ts
+#EXTINF:0 tvg-country="NI", Nat Geo Wild ES
+http://proxpanel.pro:80/live/112233/332211/663097.ts
+#EXTINF:0 tvg-country="NI", Nat Geo USA
+http://cdn1host.online:8080/live/xman1/899PBb5mwA/63.ts
+
+#EXTINF:0 tvg-country="NI", Star Channel
+http://cdn1host.online:8080/live/xman1/899PBb5mwA/15.ts
+#EXTINF:0 tvg-country="NI", A&E
+http://cdn1host.online:8080/live/xman1/899PBb5mwA/20.ts
+#EXTINF:0 tvg-country="NI", AXN
+http://cdn1host.online:8080/live/xman1/899PBb5mwA/21.ts
+#EXTINF:0 tvg-country="NI", FX
+http://cdn1host.online:8080/live/xman1/899PBb5mwA/19.ts
+
+#EXTINF:0 tvg-country="NI", Cinemax
+http://cdn1host.online:8080/live/xman1/899PBb5mwA/82.ts
+#EXTINF:0 tvg-country="NI", Golden EDGE
+http://cdn1host.online:8080/live/xman1/899PBb5mwA/84.ts
+#EXTINF:0 tvg-country="NI", Paramount
+http://cdn1host.online:8080/live/xman1/899PBb5mwA/1166.ts
+#EXTINF:0 tvg-country="NI", Sony
+http://cdn1host.online:8080/live/xman1/899PBb5mwA/16.ts
+#EXTINF:0 tvg-country="NI", Space
+http://cdn1host.online:8080/live/xman1/899PBb5mwA/79.ts
+#EXTINF:0 tvg-country="NI", Studio Universal
+http://cdn1host.online:8080/live/xman1/899PBb5mwA/86.ts
+
+#EXTINF:0 tvg-country="NI", Universal Cinema
+http://cdn1host.online:8080/live/xman1/899PBb5mwA/1662.ts
+#EXTINF:0 tvg-country="NI", Universal Crime
+http://cdn1host.online:8080/live/xman1/899PBb5mwA/1663.ts
+#EXTINF:0 tvg-country="NI", Universal Premiere
+http://cdn1host.online:8080/live/xman1/899PBb5mwA/1661.ts
+#EXTINF:0 tvg-country="NI", Universal TV
+http://cdn1host.online:8080/live/xman1/899PBb5mwA/18.ts
+
+#EXTINF:0 tvg-country="NI", HBO
+http://cdn1host.online:8080/live/xman1/899PBb5mwA/120.ts
+#EXTINF:0 tvg-country="NI", HBO 2
+http://cdn1host.online:8080/live/xman1/899PBb5mwA/121.ts
+#EXTINF:0 tvg-country="NI", HBO Plus
+http://cdn1host.online:8080/live/xman1/899PBb5mwA/610.ts
+#EXTINF:0 tvg-country="NI", HBO Extreme
+http://cdn1host.online:8080/live/xman1/899PBb5mwA/298.ts
+
+#EXTINF:0 tvg-country="NI", TNT
+http://cdn1host.online:8080/live/xman1/899PBb5mwA/74.ts
+#EXTINF:0 tvg-country="NI", TNT Series
+http://cdn1host.online:8080/live/xman1/899PBb5mwA/33.ts
+
+#EXTINF:0 tvg-country="NI", TeleNovelas
+http://cdn1host.online:8080/live/xman1/899PBb5mwA/40.ts
+#EXTINF:0 tvg-country="NI", TeleMundo internacional
+http://cdn1host.online:8080/live/xman1/899PBb5mwA/54.ts
+
+#EXTINF:0 tvg-country="NI", USA Network
+http://cdn1host.online:8080/live/xman1/899PBb5mwA/31.ts
+#EXTINF:0 tvg-country="NI", Hispan TV
+http://45.175.139.194:8000/play/95
+#EXTINF:0 tvg-country="NI", CNN en Espanol
+http://cdn1host.online:8080/live/xman1/899PBb5mwA/105.ts
+
+#EXTINF:0 tvg-country="NI", Cartoon Network
+http://cdn1host.online:8080/live/xman1/899PBb5mwA/50.ts
+#EXTINF:0 tvg-country="NI", Disney Jr
+http://cdn1host.online:8080/live/xman1/899PBb5mwA/44.ts
+#EXTINF:0 tvg-country="NI", Nick Jr
+http://cdn1host.online:8080/live/xman1/899PBb5mwA/45.ts
+#EXTINF:0 tvg-country="NI", Tooncast
+http://cdn1host.online:8080/live/xman1/899PBb5mwA/55.ts
+
+#EXTINF:0 tvg-country="NI", Eventos
